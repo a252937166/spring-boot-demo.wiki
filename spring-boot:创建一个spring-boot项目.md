@@ -14,22 +14,18 @@
 1. 打开IntelliJ IDEA（eclipse基本没用过了），`File->New->Project...`，选择`Spring Initializr`，`next`
 
 ![](https://qiniu.ouyanglol.com/blog/spring-boot:%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AAspring-boot%E9%A1%B9%E7%9B%AE1.png-blog)
-<center>图片(1)</center>
 
 2. 按照提示随便填写相关内容，`next`
 
 ![描述](https://qiniu.ouyanglol.com/blog/spring-boot:%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AAspring-boot%E9%A1%B9%E7%9B%AE2.png-blog)
-<center>图片(2)</center>
 
 3. 选择你可能需要的`jar`包，少选了也没关系，需要的时候去`pom.xml`里面添加便是，最开始选择一个`web`即可，`next`。
 
 ![在这里插入图片描述](https://qiniu.ouyanglol.com/blog/spring-boot:%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AAspring-boot%E9%A1%B9%E7%9B%AE3.png-blog)
-<center>图片(3)</center>
 
 4. 输入你的项目名，`Finish`，项目就创建好了。
 
 ![在这里插入图片描述](https://qiniu.ouyanglol.com/blog/spring-boot:%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AAspring-boot%E9%A1%B9%E7%9B%AE4.png-blog)
-<center>图片(4)</center>
 
 ## 测试
 
@@ -62,17 +58,14 @@ public class TestController {
 3. 启动项目
 
 ![在这里插入图片描述](https://qiniu.ouyanglol.com/blog/spring-boot:%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AAspring-boot%E9%A1%B9%E7%9B%AE5.png-blog)
-<center>图片(5)</center>
 
 4. 访问测试地址
 
 ![在这里插入图片描述](https://qiniu.ouyanglol.com/blog/spring-boot:%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AAspring-boot%E9%A1%B9%E7%9B%AE6.png-blog)
-<center>图片(6)</center>
 
 通过`actuator`插件可以看到，有一个刚才写好的接口的访问地址和请求方式，非常方便。
 
 ![在这里插入图片描述](https://qiniu.ouyanglol.com/blog/spring-boot:%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AAspring-boot%E9%A1%B9%E7%9B%AE7.png-blog)
-<center>图片(7)</center>
 
 这样一个最基本的`spring-boot`项目就写好了，当然要用的实际项目开发上还需要集成很多插件和工具，之后会详细讲解。
 
