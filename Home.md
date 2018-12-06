@@ -1,1 +1,1 @@
-Welcome to the spring-boot-demo wiki!
+简单讲解`spring-boot`如何集成各种开发组件，及使用方式。
