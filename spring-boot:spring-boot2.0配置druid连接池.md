@@ -98,16 +98,17 @@ spring.datasource.druid.filter.wall.config.drop-table-allow=false
 ## 测试
 
 本地访问`http://127.0.0.1:8080/druid`，输入配置文件中的账号密码，即可。
-![blog](https://qiniu.ouyanglol.com/blog/spring-boot:spring%20boot2.0%E9%85%8D%E7%BD%AEdruid%E8%BF%9E%E6%8E%A5%E6%B1%A0.png-blog)
+![blog](https://qiniu.ouyanglol.com/blog/spring-boot:spring%20boot2.0%E9%85%8D%E7%BD%AEdruid%E8%BF%9E%E6%8E%A5%E6%B1%A01.png-blog)
+
+# 项目地址
+
+**地址**:https://github.com/a252937166/spring-boot-demo
+**分支**:feature/mybatis
 
 # 参考文章
 - https://github.com/alibaba/druid/tree/master/druid-spring-boot-starter
 - https://github.com/alibaba/druid/wiki/DruidDataSource%E9%85%8D%E7%BD%AE
 - https://github.com/alibaba/druid/wiki/%E9%85%8D%E7%BD%AE-wallfilter
 
-# 项目地址
-
-**地址**:https://github.com/a252937166/spring-boot-demo
-**分支**:feature/mybatis
 
 >版权声明：本文为博主原创文章，转载请注明出处：https://blog.ouyanglol.com/article/details/258075
