@@ -340,7 +340,7 @@ public class UserControllerTest  extends DemoApplicationTests {
 
 ## 测试结果
 
-![在这里插入图片描述](https://qiniu.ouyanglol.com/blog/spring-boot:spring%20boot2.0%E9%9B%86%E6%88%90mybatis1.png-blog)
+![在这里插入图片描述](https://qiniu.ouyanglol.com/blog/spring-boot:spring-boot2.0%E9%9B%86%E6%88%90mybatis1.png)
 
 查询没问题，分页插件也成功分页。
 
