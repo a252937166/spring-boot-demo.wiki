@@ -98,7 +98,7 @@ spring.datasource.druid.filter.wall.config.drop-table-allow=false
 ## 测试
 
 本地访问`http://127.0.0.1:8080/druid`，输入配置文件中的账号密码，即可。
-![blog](https://qiniu.ouyanglol.com/blog/spring-boot:spring%20boot2.0%E9%85%8D%E7%BD%AEdruid%E8%BF%9E%E6%8E%A5%E6%B1%A01.png)
+![blog](https://qiniu.ouyanglol.com/blog/spring-boot:spring-boot2.0%E9%85%8D%E7%BD%AEdruid%E8%BF%9E%E6%8E%A5%E6%B1%A01.png)
 
 # 项目地址
 
